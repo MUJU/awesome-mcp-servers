@@ -483,6 +483,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > E-Commerce platforms.
 
+- <img src="https://gmvops.com/favicon.svg" height="14" alt="GMVOps Logo" /> **[GMVOps](https://github.com/MUJU/gmvops-agent)**<sup><sup>⭐</sup></sup> - Zero-PII global social-commerce intelligence across 23 tools & 14 markets: product research, 1–3★ review pain mining, 0–3s video hook teardowns, winning ad keyframes, public creator showcases, and free seller risk radar. Remote Streamable HTTP (`https://gmvops.com/api/mcp`) and stdio via `npx -y @gmvops/cli mcp`.
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
